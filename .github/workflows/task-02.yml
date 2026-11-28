@@ -28,7 +28,7 @@ jobs:
         id: action
         uses: ./.github/actions/echo-value
         with:
-          value: ${GITHUB_SHA}
+          value: ${{GITHUB_SHA}}
 
   # 🔒 Проверка. Не менять.
   check:
