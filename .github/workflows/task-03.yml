@@ -30,7 +30,7 @@ jobs:
       - name: Compose email
         id: mail
         run: |
-          echo "message=build: ${{ job.status }}" >> "$GITHUB_OUTPUT"
+          echo "message=build: ${{ needs.build.result }}" >> "$GITHUB_OUTPUT"
 
   # 🔒 Проверка. Не менять.
   check:
