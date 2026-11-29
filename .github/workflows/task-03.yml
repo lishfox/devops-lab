@@ -22,6 +22,7 @@ jobs:
 
   notify:
     needs: build
+    if: ${{ needs.build }}
     runs-on: ubuntu-latest
     outputs:
       message: ${{ steps.mail.outputs.message }}
