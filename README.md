@@ -30,8 +30,8 @@
 | # | Тема | Статус |
 |---|---|---|
 | [01](tasks/01-if.md) | `if:` и `${{ }}` | ✅ |
-| [02](tasks/02-expressions.md) | `${{ }}` против `$VAR` | ⬜ |
-| [03](tasks/03-status.md) | `failure()`, `needs`, `job.status` | ⬜ |
+| [02](tasks/02-expressions.md) | `${{ }}` против `$VAR` | ✅ |
+| [03](tasks/03-status.md) | `failure()`, `needs`, `job.status` | ✅ |
 
 Решил — поставь ✅.
 
